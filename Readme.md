@@ -290,3 +290,8 @@ By improving customer retention strategies, strengthening delivery operations, a
 
 ---
 
+## Dataset
+
+This analysis is based on the **Olist Brazilian E-Commerce Public Dataset**.
+
+**Source:** [Kaggle - Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)

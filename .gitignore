@@ -4,9 +4,6 @@
 # Dataset folder
 dataset/
 
-# CSV files generated for visualization
-data_to_vis/
-
 # Questionnaire document
 questioniers.docx
 
