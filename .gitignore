@@ -1,0 +1,19 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset folder
+dataset/
+
+# CSV files generated for visualization
+data_to_vis/
+
+# Questionnaire document
+questioniers.docx
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
